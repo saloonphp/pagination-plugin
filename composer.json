@@ -18,7 +18,7 @@
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.5",
         "pestphp/pest": "^3.0 || ^4.0",
-        "phpstan/phpstan": "^1.9",
+        "phpstan/phpstan": "^1.9 || ^2.0",
         "illuminate/collections": "^11.0 || ^12.0",
         "spatie/invade": "^2.0"
     },
